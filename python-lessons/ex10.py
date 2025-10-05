@@ -1,0 +1,6 @@
+a = int(input("enter 1st num: "))
+b = int(input("enter 2nd num: "))
+c = int(input("enter 3rd num: "))
+d = int(input("enter 4th num: "))
+e = int(input("enter 5th num: "))
+print(a + b - c * d / e)
